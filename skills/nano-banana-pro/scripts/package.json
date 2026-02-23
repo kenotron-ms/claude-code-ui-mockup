@@ -1,9 +1,0 @@
-{
-  "name": "nano-banana-pro-scripts",
-  "version": "1.0.0",
-  "description": "Gemini VLM scripts for Nano Banana Pro",
-  "type": "module",
-  "dependencies": {
-    "@google/genai": "^1.0.0"
-  }
-}
