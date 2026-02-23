@@ -30,28 +30,28 @@ Use Nano Banana Pro to analyze the mockup in four passes. Run each as a separate
 
 **Pass 1 — Semantic structure:**
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   analyze <mockup_path> \
   "Identify all UI components and their semantic names (use specific names like ArticleListItem, HeroCard, not generic like Card). Mark repeated components with count. Describe the layer hierarchy: what's background, what's content, what's overlay."
 ```
 
 **Pass 2 — Container inventory:**
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   analyze <mockup_path> \
   "For each container (card, pill, panel): does it have a background? border-radius? shadow? Is it full-width or constrained? What is its padding and margin? Output as JSON."
 ```
 
 **Pass 3 — Design tokens:**
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   analyze <mockup_path> \
   "Extract all design tokens as JSON: colors (hex for every background, text, accent), typography (font-family, px sizes, weights, line-heights), spacing (padding, margin, gaps in px), effects (border-radius, shadows, opacity). MEASURE, do not guess."
 ```
 
 **Pass 4 — Visual assets:**
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   analyze <mockup_path> \
   "List all images (hero backgrounds, thumbnails) with dimensions and aspect ratio. For each navigation/action icon, describe the shapes you SEE visually (topology: circles, lines, curves) — NOT the concept."
 ```

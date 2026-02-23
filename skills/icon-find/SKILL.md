@@ -18,7 +18,7 @@ Find production SVG icons for the mockup in `$ARGUMENTS`.
 Ask Nano Banana Pro to describe what icons LOOK LIKE — not what they mean:
 
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   analyze <mockup_path> \
   "Look at every icon in this UI (navigation, action buttons, etc). For each icon, describe ONLY what shapes you see visually — NOT the concept or meaning. Example: 'A circle with a dot in the center' not 'a target icon'. List: icon location, visual topology description."
 ```
@@ -61,7 +61,7 @@ For each icon, verify:
 If and ONLY IF no library icon fits, use Nano Banana Pro to generate a custom SVG icon:
 
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   generate icons/custom-icon.png \
   "A simple line-style icon showing: <topology description>. SVG-style, monochrome, 24x24 grid, clean minimal strokes, no fill."
 ```

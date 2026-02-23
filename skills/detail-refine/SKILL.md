@@ -18,7 +18,7 @@ Fine-tune `$ARGUMENTS` against the original mockup.
 Ask Nano Banana Pro to compare both images:
 
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   compare <mockup_path> <implementation_screenshot> \
   "Compare original (left) to implementation (right). List differences in:
 1. Layout & spacing
@@ -40,7 +40,7 @@ This produces a list of **potential** issues. Do not apply yet.
 For each issue in the checklist, verify by looking at the **original mockup alone**:
 
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   analyze <mockup_path> \
   "Look at ONLY this mockup. Issue to verify: '<issue description>'. Measure the actual state. Provide specific pixel measurements. What is the ground truth?"
 ```

@@ -41,7 +41,7 @@ magick montage <mockup_path> .claude/screenshots/iteration_N/screenshot.png \
 
 If ImageMagick is not available, fall back to Nano Banana Pro:
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   compare <mockup_path> .claude/screenshots/iteration_N/screenshot.png \
   "Create a side-by-side comparison showing both images." \
   "Original Mockup" "Current Implementation"
@@ -54,7 +54,7 @@ node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
 Use Nano Banana Pro to overlay visual markup on the side-by-side image:
 
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   generate .claude/screenshots/iteration_N/annotated.png \
   "TAKE THIS IMAGE showing side-by-side comparison (left=original, right=current) and ADD OVERLAY ANNOTATIONS:
 - RED circles/arrows pointing to areas that DO NOT MATCH (with text labels explaining the issue)
@@ -73,7 +73,7 @@ Make annotations CLEARLY VISIBLE with bright saturated colors." \
 Use Nano Banana Pro to read the annotated image and extract findings:
 
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   analyze .claude/screenshots/iteration_N/annotated.png \
   "You are analyzing an ANNOTATED comparison image (left=original, right=implementation). RED=problems, GREEN=matches, YELLOW=warnings.
 

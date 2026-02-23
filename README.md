@@ -13,10 +13,7 @@ Port of the [amplifier-bundle-ui-mockup](https://github.com/kenotron-ms/amplifie
 
 **Requires:** `GOOGLE_API_KEY` env var ([get one here](https://aistudio.google.com/apikey))
 
-On first use, install the Node.js dependency:
-```bash
-npm install --prefix ~/.claude/plugins/cache/ui-mockup/skills/nano-banana-pro/scripts
-```
+No other installation needed — the Gemini SDK is pre-bundled.
 
 ## Skills
 

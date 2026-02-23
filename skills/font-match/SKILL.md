@@ -16,7 +16,7 @@ Find the closest Google Fonts match for fonts in `$ARGUMENTS`.
 Most mockups use a two-font system. Use Nano Banana Pro to identify them:
 
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   analyze <mockup_path> \
   "Analyze the typography. How many distinct font families are used? For each:
 1. Which text elements use it (titles, body, labels)?
@@ -69,7 +69,7 @@ ${fonts.map(f=>`<div style="margin:12px 0"><span style="font-family:'${f}';font-
 **VLM batch ranking** (after screenshotting each batch page):
 
 ```bash
-node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.mjs \
+node ${CLAUDE_PLUGIN_ROOT}/skills/nano-banana-pro/scripts/nano_banana.bundle.js \
   compare <mockup_title_crop> <batch_screenshot> \
   "Compare the original title font (left) to the 20 candidates (right). Pick the TOP 2 that best match: stroke contrast, letter proportions, serif style, overall elegance. Output only font names." \
   "Original" "Candidates"
