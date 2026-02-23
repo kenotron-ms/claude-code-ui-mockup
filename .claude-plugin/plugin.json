@@ -1,0 +1,12 @@
+{
+  "name": "ui-mockup",
+  "description": "Mockup-to-code pipeline achieving 90%+ visual match. Includes Nano Banana Pro (Gemini VLM), font matching, icon finding, screenshot comparison, and iterative refinement.",
+  "version": "1.0.0",
+  "author": {
+    "name": "kenotron-ms"
+  },
+  "homepage": "https://github.com/kenotron-ms/claude-code-ui-mockup",
+  "repository": "https://github.com/kenotron-ms/claude-code-ui-mockup",
+  "license": "MIT",
+  "keywords": ["mockup", "ui", "design", "vlm", "gemini", "figma", "screenshot", "pixel-perfect"]
+}

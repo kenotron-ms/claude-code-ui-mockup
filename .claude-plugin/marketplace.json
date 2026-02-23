@@ -1,0 +1,23 @@
+{
+  "name": "kenotron-ms-plugins",
+  "owner": {
+    "name": "kenotron-ms"
+  },
+  "metadata": {
+    "description": "kenotron-ms Claude Code plugins"
+  },
+  "plugins": [
+    {
+      "name": "ui-mockup",
+      "source": {
+        "source": "github",
+        "repo": "kenotron-ms/claude-code-ui-mockup"
+      },
+      "description": "Mockup-to-code pipeline achieving 90%+ visual match using Gemini VLM",
+      "version": "1.0.0",
+      "author": {
+        "name": "kenotron-ms"
+      }
+    }
+  ]
+}
